@@ -21,8 +21,9 @@ PIL (Python Imaging Library)
 Valid Google Gemini AI API Key
 
 🛠️ Installation
+
 1. Clone the Repository
-bashgit clone https://github.com/yourusername/adobe-stock-image-processor.git
+bashgit clone https://github.com/chiran-official/adobe-stock-image-processor.git
 cd adobe-stock-image-processor
 2. Create Virtual Environment (Recommended)
 bashpython -m venv venv
