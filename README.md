@@ -8,7 +8,7 @@
 [![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)](https://python.org/)
 [![Google AI](https://img.shields.io/badge/Google%20AI-4285F4?style=for-the-badge&logo=google&logoColor=white)](https://ai.google.dev/)
 
-![App Screenshot](https://i.postimg.cc/8kn1Qxgz/Adobe-Stock-Image-Processor.png)
+![App Screenshot](assets/screenshot.png)
 
 </div>
 
